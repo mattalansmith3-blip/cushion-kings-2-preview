@@ -6,14 +6,16 @@ Live site: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/
 
 ## Current build
 
-- **Label:** CK2 Phase 2 night-flow preview
-- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-4860442/
+- **Label:** CK2 Phase 3 color preview
+- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p3-color-f99127f/
 - **Source repo:** https://github.com/mattalansmith3-blip/cushion-kings-2
-- **Source commit:** [`4860442`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/48604425dab2e9e94bdce42c4c25cf46f0c8524e) (`48604425dab2e9e94bdce42c4c25cf46f0c8524e`)
-- **Source date:** 1 Dec 2026, 10:00 PM PT (America/Los_Angeles)
-- **Notes:** Career calendar clip and pause-chip / button-map fixes (#138) on top of the #136 night flow. Local ci-local 9/9 (pins 0346a248 / 6d1fe14c at 17976, contact pack 5cbe0378, track night a51ef8f2). Entry 237.3/240 KB WARN.
+- **Source commit:** [`f99127f`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/f99127f7e35b229658c15186e5855b36370d9b55) (`f99127f7e35b229658c15186e5855b36370d9b55`)
+- **Source date:** 2 Dec 2026, 5:33 AM PT (America/Los_Angeles)
+- **Notes:** Option B sunset accents (#140): Title orange, Career magenta, Garage teal; gold primary buttons; gradient panels. Local ci-local 9/9 (pins 0346a248 / 6d1fe14c at 17976, contact pack 5cbe0378, track night a51ef8f2). Entry 237.3/240 KB WARN.
 
 ## Earlier builds
+
+- [`4860442`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/48604425dab2e9e94bdce42c4c25cf46f0c8524e) — Career calendar clip and pause-chip / button-map fixes (#138) on the #136 night flow: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-4860442/
 
 - [`fb3b84e`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/fb3b84ec6986c8e40d46b0a4a46dc266275f796d) — Career night flow (#136) on locked DESIGN §5.1 (heats, Dash, B-Main, A-Main), plus earlier main through #137: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-fb3b84e/
 
