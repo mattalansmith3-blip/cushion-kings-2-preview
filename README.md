@@ -6,14 +6,16 @@ Live site: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/
 
 ## Current build
 
-- **Label:** CK2 Phase 3 color preview
-- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p3-color-f99127f/
+- **Label:** CK2 Phase 4 wall-face preview
+- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p4-wall-96d76be/
 - **Source repo:** https://github.com/mattalansmith3-blip/cushion-kings-2
-- **Source commit:** [`f99127f`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/f99127f7e35b229658c15186e5855b36370d9b55) (`f99127f7e35b229658c15186e5855b36370d9b55`)
-- **Source date:** 2 Dec 2026, 5:33 AM PT (America/Los_Angeles)
-- **Notes:** Option B sunset accents (#140): Title orange, Career magenta, Garage teal; gold primary buttons; gradient panels. Local ci-local 9/9 (pins 0346a248 / 6d1fe14c at 17976, contact pack 5cbe0378, track night a51ef8f2). Entry 237.3/240 KB WARN.
+- **Source commit:** [`96d76be`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/96d76be02ba518697e08a780d4e86ae635b2c236) (`96d76be02ba518697e08a780d4e86ae635b2c236`)
+- **Source date:** 2 Dec 2026, 5:39 AM PT (America/Los_Angeles)
+- **Notes:** Post-merge review of #141 wall-face fix (plain merge, no [skip ci]). Pins moved as stated (da5d68bf / b6a8fbdf at 18128, contact 6d598564, night 0607acba). Local ci-local 9/9. Entry 238.0/240 KB WARN.
 
 ## Earlier builds
+
+- [`f99127f`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/f99127f7e35b229658c15186e5855b36370d9b55) — Option B sunset accents (#140): Title orange, Career magenta, Garage teal; gold primary buttons; gradient panels: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p3-color-f99127f/
 
 - [`4860442`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/48604425dab2e9e94bdce42c4c25cf46f0c8524e) — Career calendar clip and pause-chip / button-map fixes (#138) on the #136 night flow: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-4860442/
 
