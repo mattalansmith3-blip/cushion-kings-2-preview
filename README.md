@@ -6,14 +6,16 @@ Live site: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/
 
 ## Current build
 
-- **Label:** CK2 Phase 1 hot-lap preview
-- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p1-hotlap-58218b8/
+- **Label:** CK2 Phase 2 night-flow preview
+- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-fb3b84e/
 - **Source repo:** https://github.com/mattalansmith3-blip/cushion-kings-2
-- **Source commit:** [`58218b8`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/58218b847200884dc8eda0a42fe87e33ebd512bb) (`58218b847200884dc8eda0a42fe87e33ebd512bb`)
-- **Source date:** 26 Nov 2026, 10:13 PM PT (America/Los_Angeles)
-- **Notes:** Combined main preview after UI landscape layout and title-logo portrait clearance (#130, #128), Render atlas preload and outfield-to-horizon / r5b review (#127, #132), plus earlier shell, Career/Quick Race, follow cam, and Physics night/contact/wall work. Local ci-local 9/9 on the stacked tip (pins 0346a248 / 6d1fe14c at 17976, contact pack 5cbe0378, track night a51ef8f2). Entry 235.8/240 KB.
+- **Source commit:** [`fb3b84e`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/fb3b84ec6986c8e40d46b0a4a46dc266275f796d) (`fb3b84ec6986c8e40d46b0a4a46dc266275f796d`)
+- **Source date:** 1 Dec 2026, 8:36 PM PT (America/Los_Angeles)
+- **Notes:** Career night flow (#136) on locked DESIGN §5.1 (heats, Dash, B-Main, A-Main), plus earlier main through #137. Local ci-local 9/9 (pins 0346a248 / 6d1fe14c at 17976, contact pack 5cbe0378, track night a51ef8f2). Entry 237.2/240 KB WARN.
 
 ## Earlier builds
+
+- [`58218b8`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/58218b847200884dc8eda0a42fe87e33ebd512bb) — Combined main: UI landscape layout and title-logo portrait clearance (#130, #128); Render atlas preload and outfield-to-horizon / r5b review (#127, #132); earlier shell, Career/Quick Race, follow cam, and Physics night/contact/wall work: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p1-hotlap-58218b8/
 
 - [`9bef6bf`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/9bef6bf5163d62c0f485779916ec508bcab4ebbc) — Combined main: UI shell, Garage, Quick Race, and Career hub; Render follow cam, r5 horizon strip / town glow / logo B KTX2; Physics T1 wall fix and pit pads: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p1-hotlap-9bef6bf/
 - [`fbb6c60`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/fbb6c6053c0123779695f4e8ce8b89b3b74c57c2) — title, pre-lap garage, and hot lap, plus Physics grip / setup / pursuit floors (#101, #103, #104): https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p1-hotlap-fbb6c60/
