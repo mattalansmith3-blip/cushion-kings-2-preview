@@ -7,13 +7,15 @@ Live site: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/
 ## Current build
 
 - **Label:** CK2 Phase 2 night-flow preview
-- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-fb3b84e/
+- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-4860442/
 - **Source repo:** https://github.com/mattalansmith3-blip/cushion-kings-2
-- **Source commit:** [`fb3b84e`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/fb3b84ec6986c8e40d46b0a4a46dc266275f796d) (`fb3b84ec6986c8e40d46b0a4a46dc266275f796d`)
-- **Source date:** 1 Dec 2026, 8:36 PM PT (America/Los_Angeles)
-- **Notes:** Career night flow (#136) on locked DESIGN §5.1 (heats, Dash, B-Main, A-Main), plus earlier main through #137. Local ci-local 9/9 (pins 0346a248 / 6d1fe14c at 17976, contact pack 5cbe0378, track night a51ef8f2). Entry 237.2/240 KB WARN.
+- **Source commit:** [`4860442`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/48604425dab2e9e94bdce42c4c25cf46f0c8524e) (`48604425dab2e9e94bdce42c4c25cf46f0c8524e`)
+- **Source date:** 1 Dec 2026, 10:00 PM PT (America/Los_Angeles)
+- **Notes:** Career calendar clip and pause-chip / button-map fixes (#138) on top of the #136 night flow. Local ci-local 9/9 (pins 0346a248 / 6d1fe14c at 17976, contact pack 5cbe0378, track night a51ef8f2). Entry 237.3/240 KB WARN.
 
 ## Earlier builds
+
+- [`fb3b84e`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/fb3b84ec6986c8e40d46b0a4a46dc266275f796d) — Career night flow (#136) on locked DESIGN §5.1 (heats, Dash, B-Main, A-Main), plus earlier main through #137: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p2-night-fb3b84e/
 
 - [`58218b8`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/58218b847200884dc8eda0a42fe87e33ebd512bb) — Combined main: UI landscape layout and title-logo portrait clearance (#130, #128); Render atlas preload and outfield-to-horizon / r5b review (#127, #132); earlier shell, Career/Quick Race, follow cam, and Physics night/contact/wall work: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p1-hotlap-58218b8/
 
