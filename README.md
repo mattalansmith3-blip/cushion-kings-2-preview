@@ -6,14 +6,17 @@ Live site: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/
 
 ## Current build
 
-- **Label:** CK2 Phase 5 main preview
-- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p5-main-04d6a4d/
+- **Label:** CK2 engine braking preview
+- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p6-engine-8c8b2f8/
 - **Source repo:** https://github.com/mattalansmith3-blip/cushion-kings-2
-- **Source commit:** [`04d6a4d`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/04d6a4d6d13f9e7a8da1e8f71a8e17329508a30d) (`04d6a4d6d13f9e7a8da1e8f71a8e17329508a30d`)
-- **Source date:** 2 Dec 2026, 6:00 AM PT (America/Los_Angeles)
-- **Notes:** Current origin/main: #141 wall-face, #142 feel-metrics (harness only), #144 steer-map. Pins: seed1 da5d68bf/18128 and 20261121 b6a8fbdf/18128 unchanged, night 0607acba unchanged, contact 6d598564 → d9998d68. Entry 238.0/240 KB WARN.
+- **Source commit:** [`8c8b2f8`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/8c8b2f8faee7eafee2ff2e70cc2203394d9c298c) (`8c8b2f8faee7eafee2ff2e70cc2203394d9c298c`)
+- **Source date:** 3 Dec 2026, 1:25 PM PT (America/Los_Angeles)
+- **Notes:** PR #145 engine braking and per-track straight cap. Not merged to origin/main, which remains `04d6a4d` (p5). Quarter WOT tops near 48.5 m/s, third near 65.8, half near 77.0. Entry 239.1/240 KB WARN.
 
 ## Earlier builds
+
+- [`04d6a4d`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/04d6a4d6d13f9e7a8da1e8f71a8e17329508a30d) — Phase 5 main preview (#141 wall-face, #142 feel-metrics, #144 steer-map): https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p5-main-04d6a4d/
+
 
 - [`96d76be`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/96d76be02ba518697e08a780d4e86ae635b2c236) — #141 wall-face fix (post-merge review): https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p4-wall-96d76be/
 
