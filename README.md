@@ -6,14 +6,16 @@ Live site: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/
 
 ## Current build
 
-- **Label:** CK2 Phase 4 wall-face preview
-- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p4-wall-96d76be/
+- **Label:** CK2 Phase 5 main preview
+- **Play:** https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p5-main-04d6a4d/
 - **Source repo:** https://github.com/mattalansmith3-blip/cushion-kings-2
-- **Source commit:** [`96d76be`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/96d76be02ba518697e08a780d4e86ae635b2c236) (`96d76be02ba518697e08a780d4e86ae635b2c236`)
-- **Source date:** 2 Dec 2026, 5:39 AM PT (America/Los_Angeles)
-- **Notes:** Post-merge review of #141 wall-face fix (plain merge, no [skip ci]). Pins moved as stated (da5d68bf / b6a8fbdf at 18128, contact 6d598564, night 0607acba). Local ci-local 9/9. Entry 238.0/240 KB WARN.
+- **Source commit:** [`04d6a4d`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/04d6a4d6d13f9e7a8da1e8f71a8e17329508a30d) (`04d6a4d6d13f9e7a8da1e8f71a8e17329508a30d`)
+- **Source date:** 2 Dec 2026, 6:00 AM PT (America/Los_Angeles)
+- **Notes:** Current origin/main: #141 wall-face, #142 feel-metrics (harness only), #144 steer-map. Pins: seed1 da5d68bf/18128 and 20261121 b6a8fbdf/18128 unchanged, night 0607acba unchanged, contact 6d598564 → d9998d68. Entry 238.0/240 KB WARN.
 
 ## Earlier builds
+
+- [`96d76be`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/96d76be02ba518697e08a780d4e86ae635b2c236) — #141 wall-face fix (post-merge review): https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p4-wall-96d76be/
 
 - [`f99127f`](https://github.com/mattalansmith3-blip/cushion-kings-2/commit/f99127f7e35b229658c15186e5855b36370d9b55) — Option B sunset accents (#140): Title orange, Career magenta, Garage teal; gold primary buttons; gradient panels: https://mattalansmith3-blip.github.io/cushion-kings-2-preview/p/p3-color-f99127f/
 
